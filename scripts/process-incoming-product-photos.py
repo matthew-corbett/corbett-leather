@@ -106,6 +106,14 @@ SPECS = {
         "color": 1.05,
         "role": "Work gallery — clutch wallet interior",
     },
+    "compact-mirrors-trio": {
+        "out": "corbett-leather-compact-mirrors-trio",
+        "max": 1400,
+        "crop": 0.96,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — exotic leather compact mirrors trio",
+    },
 }
 
 
