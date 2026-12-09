@@ -114,6 +114,46 @@ SPECS = {
         "color": 1.05,
         "role": "Work gallery — exotic leather compact mirrors trio",
     },
+    "clutch-wallet-brown-open": {
+        "out": "corbett-leather-clutch-wallet-brown-open",
+        "max": 1400,
+        "crop": 0.94,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — clutch wallet, brown open / black closed",
+    },
+    "clutch-wallet-interior": {
+        "out": "corbett-leather-clutch-wallet-interior",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.08,
+        "color": 1.05,
+        "role": "Work gallery — clutch wallet interior, black with purple zipper",
+    },
+    "pint-wrap-hero": {
+        "out": "corbett-leather-pint-wrap-hero",
+        "max": 1400,
+        "crop": 0.94,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — pint glass wrap on glass",
+    },
+    "pint-wrap-snaps": {
+        "out": "corbett-leather-pint-wrap-snaps",
+        "max": 1400,
+        "crop": 0.94,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — pint glass wrap snap closure back",
+    },
+    "money-clip-stacked": {
+        "out": "corbett-leather-money-clip-stacked",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.08,
+        "color": 1.05,
+        "role": "Work gallery — money clip wallet, plain + basketweave stacked",
+    },
 }
 
 

@@ -9,6 +9,11 @@ Drop originals here, then rename to these stems (any of .jpg/.jpeg/.png/.heic):
   envelope-wallet-open.jpg     # open snap wallet, empty pocket / flesh side showing
   clutch-wallet-closed.jpg     # black clutch, dual-color saddle stitch, two snaps
   clutch-wallet-open.jpg       # clutch interior — card slots and zip pocket
+  clutch-wallet-brown-open.jpg # brown clutch open, cream stitch, black clutch closed beside it
+  clutch-wallet-interior.jpg   # black clutch interior close-up — purple zipper, card slots
+  pint-wrap-hero.jpg           # pint glass wrap on a 16 oz shaker pint, logo front
+  pint-wrap-snaps.jpg          # pint glass wrap snap closure back, on glass
+  money-clip-stacked.jpg       # money clip wallets stacked — basketweave over plain walnut
 
 Legacy incoming names still accepted by the processor:
   lily-clutch-flat.jpg → same as lily-binder-flat
