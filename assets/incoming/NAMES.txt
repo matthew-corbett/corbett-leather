@@ -14,6 +14,11 @@ Drop originals here, then rename to these stems (any of .jpg/.jpeg/.png/.heic):
   pint-wrap-hero.jpg           # pint glass wrap on a 16 oz shaker pint, logo front
   pint-wrap-snaps.jpg          # pint glass wrap snap closure back, on glass
   money-clip-stacked.jpg       # money clip wallets stacked — basketweave over plain walnut
+  card-wallet-in-hand.jpg      # minimalist card wallet, in-hand hero — portrait
+  card-wallet-fanned.jpg       # minimalist card wallet, four colors fanned on bench
+  passport-wallet-hero.jpg     # passport wallet, brown open with US passport + cards, green stitch
+  passport-wallet-tan.jpg      # passport wallet, russet open, black stitch
+  west-point-coasters-crest.jpg # West Point coasters, black stack with crest
 
 Legacy incoming names still accepted by the processor:
   lily-clutch-flat.jpg → same as lily-binder-flat

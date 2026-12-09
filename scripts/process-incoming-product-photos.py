@@ -154,6 +154,46 @@ SPECS = {
         "color": 1.05,
         "role": "Work gallery — money clip wallet, plain + basketweave stacked",
     },
+    "card-wallet-in-hand": {
+        "out": "corbett-leather-card-wallet-in-hand",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.08,
+        "color": 1.05,
+        "role": "Work gallery — minimalist card wallet, in-hand hero (portrait)",
+    },
+    "card-wallet-fanned": {
+        "out": "corbett-leather-card-wallet-fanned",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.08,
+        "color": 1.05,
+        "role": "Work gallery — minimalist card wallet, four colors fanned",
+    },
+    "passport-wallet-hero": {
+        "out": "corbett-leather-passport-wallet-hero",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — passport wallet, brown open with passport",
+    },
+    "passport-wallet-tan": {
+        "out": "corbett-leather-passport-wallet-tan",
+        "max": 1400,
+        "crop": 0.9,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — passport wallet, russet open, black stitch",
+    },
+    "west-point-coasters-crest": {
+        "out": "corbett-leather-west-point-coasters-crest",
+        "max": 1400,
+        "crop": 0.94,
+        "contrast": 1.06,
+        "color": 1.05,
+        "role": "Work gallery — West Point leather coasters, black crest stack",
+    },
 }
 
 
